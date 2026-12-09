@@ -1,0 +1,10 @@
+{
+  "name": "YKS ROTAM",
+  "short_name": "ROTAM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#0a1020",
+  "description": "YKS çalışma ve deneme takip uygulaması",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
